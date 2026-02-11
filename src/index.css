@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-yellow: #FFD700;
+  --color-brand-green: #008000;
+}
+
+/* Custom base styles if needed */
+body {
+  @apply antialiased text-gray-900 bg-white;
+}
